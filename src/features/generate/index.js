@@ -1,0 +1,1 @@
+export { GeneratePostModal } from './GeneratePostModal'
